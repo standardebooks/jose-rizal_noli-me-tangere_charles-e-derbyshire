@@ -47,7 +47,7 @@
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/6737</dc:source>
 		<dc:source>https://archive.org/details/socialcancer00derbgoog</dc:source>
-		<meta property="schema:wordCount">168757</meta>
+		<meta property="schema:wordCount">168755</meta>
 		<meta property="schema:educationalLevel">69.21</meta>
 		<link href="https://en.wikipedia.org/wiki/Noli_Me_T%C3%A1ngere_(novel)" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
